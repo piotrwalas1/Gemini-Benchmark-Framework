@@ -86,3 +86,5 @@ Wyniki analiz są generowane automatycznie i dostępne bezpośrednio w głównym
 3.  Zainstaluj wymagania: `pip install pandas matplotlib numpy tabulate`.
 4.  Skonfiguruj plik `.env` (API Keys dla Gemini i Judge).
 5.  Uruchom analizę: `python main_tester_all.py` -> `python generate_visualizations.py`.
+
+   * [**Inne projekty**](https://github.com/piotrwalas1)
