@@ -87,4 +87,4 @@ Wyniki analiz są generowane automatycznie i dostępne bezpośrednio w głównym
 4.  Skonfiguruj plik `.env` (API Keys dla Gemini i Judge).
 5.  Uruchom analizę: `python main_tester_all.py` -> `python generate_visualizations.py`.
 
-   ## [**Inne projekty**](https://github.com/piotrwalas1)
+   ## [**Pozostałe projekty**](https://github.com/piotrwalas1) - https://github.com/piotrwalas1
